@@ -1,0 +1,99 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #ddd;
+}
+
+.car-cards-wrapper {
+    display: grid;
+    overflow: hidden;
+    margin: 20px;
+    gap: 20px;
+
+.car-card {
+    background: var(--bg-color);
+    padding: 47.5px 48px;
+    max-width: 100%;
+    min-height: 500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-direction: column;
+    border-radius: 8px;
+
+    .card-content-box {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        align-items: start;
+        color: white;
+
+        .card-content-img {
+            height: 40px;
+        }
+
+        .content-title {
+            margin-top: 15px;
+            font: 40px 'Big Shoulders', sans-serif;
+            text-transform: uppercase;
+            line-height: 100%;
+            letter-spacing: 1.4px;
+        }
+
+        .content-text {
+            font: 300 15px 'Lexend Deca', sans-serif;
+            opacity: 0.75;
+            letter-spacing: 0.19px;
+            line-height: 25px;
+            margin-top: 5px;
+        }
+
+    }
+
+    .card-link {
+        text-decoration: none;
+        color: var(--text-color);
+        background-color: white;
+        font: 445 15px 'Lexend Deca',sans-serif;
+        padding: 14.5px 31.25px;
+        border-radius: 50px;
+        margin-left: 0.5px;
+        transition: opacity 0.5s;
+    }
+
+    .card-link:hover {
+        opacity: 0.75;
+        transition: opacity 0.5s;
+    }
+
+}
+}
+
+@media (min-width: 620px) {
+    .car-cards-wrapper {
+        grid-template-columns: repeat(2,1fr);
+        width: auto;
+        border-radius: 8px;
+    }
+}
+
+@media (min-width: 960px) {
+    .car-cards-wrapper {
+        grid-template-columns: repeat(3,1fr);
+        width: auto;
+        gap: 0;
+        border-radius: 8px;
+         .car-card {
+            border-radius: 0px;
+            width: 307px;
+        }
+    }
+}
+
+.sedans {
+
+}
